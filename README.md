@@ -1,36 +1,38 @@
-<h1 align="center">¡Hola! Soy [Tu Nombre] 👋</h1>
-<h3 align="center">[Tu rol, ej: Desarrollador Full Stack | Estudiante de Ingeniería | Creador de proyectos]</h3>
+<h1 align="center">Hi there! I'm Pilucaspalletas 👋</h1>
+<h3 align="center">Developer & Creator | Building cool stuff for the web</h3>
 
 ---
 
-### 🚀 Sobre mí
-- 🔭 Actualmente estoy trabajando en **[Nombre de tu proyecto actual o empresa]**.
-- 🌱 Estoy aprendiendo **[Tecnología o área que estés estudiando ahora]**.
-- 💬 Pregúntame sobre **[Tus temas fuertes, ej: JavaScript, Python, bases de datos]**.
-- ⚡ Dato curioso: **[Algo breve sobre ti, ej: me muevo a base de café y atajos de teclado]**.
+### 🚀 About Me
+- 🔭 Currently building **[MyUser.gg](https://myuser.gg)** — an all-in-one bio link platform where you can create customizable profile pages with your social links, music, and widgets to build your online presence.
+- 💻 I work with **HTML**, **CSS**, **JavaScript**, **Lua**, and **Python**.
+- 🌱 Always learning new things and improving my projects.
+- ⚡ Fun fact: Turning ideas and code into interactive experiences.
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+### 🛠️ Tech Stack
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
 
-### 📊 Mis estadísticas de GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
-</p>
+### ✨ Featured Project
+<div align="left">
+  <h4><a href="https://myuser.gg">🔗 MyUser.gg</a></h4>
+  <p>Create a free, fully customizable bio link page featuring your social links, embedded music, interactive widgets, and custom styling—all in one place.</p>
+</div>
 
 ---
 
-### 📫 Contacto
-- 💼 **LinkedIn:** [tu-usuario](https://linkedin.com/in/tu-usuario)
-- 🌐 **Portfolio / Web:** [tuweb.com](https://tuweb.com)
-- 📧 **Email:** tuemail@ejemplo.com
+### 📫 Contact Me
+<p align="left">
+  <a href="https://discord.com/users/1522037587143823481" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+</p>
