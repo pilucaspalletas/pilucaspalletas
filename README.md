@@ -7,7 +7,6 @@
 - 🔭 Currently building **[MyUser.gg](https://myuser.gg)** — an all-in-one bio link platform where you can create customizable profile pages with your social links, music, and widgets to build your online presence.
 - 💻 I work with **HTML**, **CSS**, **JavaScript**, **Lua**, and **Python**.
 - 🌱 Always learning new things and improving my projects.
-- ⚡ Fun fact: Turning ideas and code into interactive experiences.
 
 ---
 
